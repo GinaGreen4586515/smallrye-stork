@@ -5,14 +5,14 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <artifactId>smallrye-service-discovery-parent</artifactId>
-        <groupId>io.smallrye</groupId>
+        <groupId>io.smallrye.dux</groupId>
+        <artifactId>smallrye-dux-parent</artifactId>
         <version>1.0-SNAPSHOT</version>
     </parent>
 
-    <artifactId>smallrye-service-discovery-core</artifactId>
+    <artifactId>smallrye-dux-core</artifactId>
 
-    <name>SmallRye Service Discovery : Core</name>
+    <name>SmallRye Dux : Core</name>
 
     <dependencies>
         <dependency>
