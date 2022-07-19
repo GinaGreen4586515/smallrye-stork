@@ -26,7 +26,7 @@
 
     <artifactId>stork-service-discovery-consul</artifactId>
 
-    <name>SmallRye Stork Service Discovery : Consul List</name>
+    <name>SmallRye Stork Service Discovery : Consul</name>
 
     <properties>
         <revapi.skip>false</revapi.skip>
