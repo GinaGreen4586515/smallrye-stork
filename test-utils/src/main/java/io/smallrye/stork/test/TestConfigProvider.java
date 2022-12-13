@@ -18,7 +18,7 @@ public class TestConfigProvider implements ConfigProvider {
     private static final List<ServiceConfig> configs = new ArrayList<>();
     private static final List<ServiceRegistrarConfig> registrarConfigs = new ArrayList<>();
 
-    private static int priority = Integer.MAX_VALUE;
+    private static int priority = Integer.MAX_VALUE - 1;
 
     public static void setPriority(int priority) {
         TestConfigProvider.priority = priority;
