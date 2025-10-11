@@ -22,3 +22,5 @@ However, you can also configure it explicitly as follows:
     ```properties
     quarkus.stork.my-service.load-balancer.type=round-robin
     ```
+
+<!-- Auto-update: 2025-10-11T08:13:23.278896 -->
